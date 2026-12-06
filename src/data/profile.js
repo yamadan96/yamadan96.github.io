@@ -87,6 +87,14 @@ const profile = {
   // line は1行だけ。長い説明は書かない（LLMATCH の意匠特許は Research の research-09 が持つ）
   achievements: [
     {
+      // 出所：Kaggle の Certificate of Achievement（2026-11-03 付）
+      title: 'Kaggle ARC Prize 2026 - ARC-AGI-3 銀メダル（97位 / 4,923チーム）',
+      line: '2026年11月。Competition Silver Medalist',
+      links: [
+        { label: '証明書', url: '/certificates/kaggle-arc-prize-2026-arc-agi-3-silver.png' },
+      ],
+    },
+    {
       title: 'DECC 2025 ファイナリスト',
       line: 'DISCOプログラミングコンテスト本戦出場（半導体製造装置の実機制御）',
       links: [
