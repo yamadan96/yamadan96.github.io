@@ -91,6 +91,7 @@ const profile = {
       title: 'Kaggle ARC Prize 2026 - ARC-AGI-3 銀メダル（97位 / 4,923チーム）',
       line: '2026年11月。Competition Silver Medalist',
       links: [
+        { label: 'コンペページ', url: 'https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3' },
         { label: '証明書', url: '/certificates/kaggle-arc-prize-2026-arc-agi-3-silver.png' },
       ],
     },
