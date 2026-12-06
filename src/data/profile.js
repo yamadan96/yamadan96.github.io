@@ -93,6 +93,7 @@ const profile = {
       links: [
         { label: 'コンペページ', url: 'https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3' },
         { label: '証明書', url: '/certificates/kaggle-arc-prize-2026-arc-agi-3-silver.png' },
+        { label: 'Kaggle プロフィール', url: 'https://www.kaggle.com/yamadan96' },
       ],
     },
     {
